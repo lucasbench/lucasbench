@@ -2,13 +2,14 @@
 
 Support engineer at a managed services provider, working day to day with Microsoft 365, Entra ID and Azure. I build tools that help small businesses switch on AI without exposing their data.
 
-#### Featured: [reAIdy](https://github.com/lucasbench/reAIdy) · [live demo](https://lucasbench.github.io/reAIdy/)
+#### Featured: [ai-readiness](https://github.com/lucasbench/ai-readiness)
 
-AI assistants answer with everything a user can open, so an overshared folder becomes an answer to anyone who asks. reAIdy walks an IT engineer through 31 controls (sign-ins, oversharing, labels and DLP, AI apps, and AI agents and connectors) for Microsoft 365 or Google Workspace, scores the office, and writes a plain-English client report.
+AI assistants answer with everything a user can open, so an overshared folder becomes an answer to anyone who asks. ai-readiness checks whether a small office is safe to switch on Copilot and other AI tools, and keeps a person in charge of every fix.
 
-- Installs on Windows, iOS and Android as a web app, and works offline
-- Single file, no backend: client findings never leave the engineer's device
-- Covers agents too: least-privilege connectors, human approval for actions, prompt-injection safeguards
+- **Check:** a read-only scan of the Microsoft 365 tenant (sign-ins and MFA, files shared with anyone, labels, AI apps) and of each Windows PC
+- **Report:** a score, the riskiest findings first, and what changed since last month
+- **Fix:** an AI agent on Claude proposes each fix with its evidence, risk and undo steps. A person approves it and makes the change; the agent can't change anything
+- **Prove:** a re-check confirms the fix worked, and every decision goes in a change log
 
 #### What I work with
 
