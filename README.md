@@ -2,7 +2,7 @@
 
 Support engineer at a managed services provider, working day to day with Microsoft 365, Entra ID and Azure. I build tools that help small businesses switch on AI without exposing their data.
 
-#### Featured: [ai-readiness](https://github.com/lucasbench/ai-readiness) · [sample report](https://github.com/lucasbench/ai-readiness/blob/main/site/sample-report.pdf) (made-up data)
+#### Featured: ai-readiness (private for now) · [sample report](ai-readiness-sample-report.pdf) (made-up data)
 
 AI assistants answer with everything a user can open, so an overshared folder becomes an answer to anyone who asks. ai-readiness checks whether a small office is safe to switch on Copilot and other AI tools, and keeps a person in charge of every fix.
 
